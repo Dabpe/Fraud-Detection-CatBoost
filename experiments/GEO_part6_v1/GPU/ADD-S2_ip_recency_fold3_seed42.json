@@ -1,0 +1,64 @@
+{
+  "config": {
+    "candidate": "ADD-S2_ip_recency",
+    "fold": 3,
+    "features": [
+      "card_id",
+      "customer_age",
+      "customer_home_country",
+      "account_age_days",
+      "amount",
+      "merchant_id",
+      "merchant_category",
+      "merchant_country",
+      "is_foreign_merchant",
+      "channel",
+      "card_present",
+      "device_id",
+      "ip_country",
+      "is_foreign_ip",
+      "minutes_since_previous_txn",
+      "card_amount_median",
+      "card_amount_mean",
+      "amount_to_card_median",
+      "amount_minus_card_median",
+      "card_merchant_txn_count",
+      "card_unique_merchants",
+      "minutes_since_same_ip_country",
+      "minutes_until_same_ip_country",
+      "same_ip_country_surrounding_1h_count"
+    ],
+    "params": {
+      "iterations": 600,
+      "depth": 6,
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 3.0,
+      "loss_function": "Logloss",
+      "eval_metric": "AUC",
+      "task_type": "GPU",
+      "random_seed": 42,
+      "verbose": false,
+      "allow_writing_files": false,
+      "devices": "0"
+    },
+    "data_hash": {
+      "train.csv": "3b3bec8b14947fa29de93ec597cd5775fe1923b92afaf92925a5ce7b8072c718",
+      "test.csv": "7aee6a44aefdd2a2428c13b927f2d041b44ad60ed24f5bd8984ca45567d3c9a6"
+    },
+    "feature_hash": "15a3c5de25ff0230169bcb88502de329c214bc3fd1dab37f8b5bb689a89f4f7e",
+    "catboost_version": "1.2.10",
+    "early_stopping": 70
+  },
+  "metrics": {
+    "candidate": "ADD-S2_ip_recency",
+    "fold": 3,
+    "seed": 42,
+    "n_features": 24,
+    "roc_auc": 0.9693920696567276,
+    "average_precision": 0.6438895591224425,
+    "recall_at_top1pct": 0.48717948717948717,
+    "frauds_caught": 76,
+    "best_iteration": 153,
+    "seconds": 6.75
+  }
+}

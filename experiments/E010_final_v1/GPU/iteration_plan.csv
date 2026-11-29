@@ -1,0 +1,5 @@
+candidate,seed,fold1_trees,fold2_trees,fold3_trees,final_iterations
+H01-minute,42,204,171,113,171
+H01-minute,123,532,175,161,175
+H01-minute,314,461,434,189,434
+V01-minute,42,470,464,137,464

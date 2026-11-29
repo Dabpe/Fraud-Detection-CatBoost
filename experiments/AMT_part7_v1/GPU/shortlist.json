@@ -1,0 +1,10 @@
+{
+  "tolerance": 0.001,
+  "candidates": [
+    "AMT-BASE",
+    "AMT-REF24",
+    "DROP-G_dispersion"
+  ],
+  "strongest_control_auc": 0.9633160952642639,
+  "peak_exceeds_control": true
+}
