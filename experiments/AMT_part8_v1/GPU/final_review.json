@@ -1,0 +1,12 @@
+{
+  "seed42_peak": "R01",
+  "seed42_compact": "R08",
+  "robust_peak": "R01",
+  "robust_compact": "R08",
+  "best_oof_ensemble": "ENS-TOP2",
+  "tolerance": 0.001,
+  "stage1_evaluations": 42,
+  "robustness_evaluations": 24,
+  "new_fits_this_run": 48,
+  "note": "Provisional candidates only. Review before E011 final training."
+}

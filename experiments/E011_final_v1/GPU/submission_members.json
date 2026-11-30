@@ -1,0 +1,68 @@
+{
+  "E011-A": [
+    {
+      "candidate": "R01",
+      "seed": 42
+    }
+  ],
+  "E011-B": [
+    {
+      "candidate": "R08",
+      "seed": 42
+    }
+  ],
+  "E011-C": [
+    {
+      "candidate": "R01",
+      "seed": 42
+    },
+    {
+      "candidate": "R01",
+      "seed": 123
+    },
+    {
+      "candidate": "R01",
+      "seed": 314
+    }
+  ],
+  "E011-D": [
+    {
+      "candidate": "R08",
+      "seed": 42
+    },
+    {
+      "candidate": "R08",
+      "seed": 123
+    },
+    {
+      "candidate": "R08",
+      "seed": 314
+    }
+  ],
+  "E011-E": [
+    {
+      "candidate": "R01",
+      "seed": 42
+    },
+    {
+      "candidate": "R01",
+      "seed": 123
+    },
+    {
+      "candidate": "R01",
+      "seed": 314
+    },
+    {
+      "candidate": "R08",
+      "seed": 42
+    },
+    {
+      "candidate": "R08",
+      "seed": 123
+    },
+    {
+      "candidate": "R08",
+      "seed": 314
+    }
+  ]
+}

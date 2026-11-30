@@ -1,0 +1,16 @@
+{
+  "tolerance": 0.001,
+  "seed42_peak": "R01",
+  "seed42_compact": "R08",
+  "candidates": [
+    "AMT-REF24",
+    "REPLACE-5min",
+    "R01",
+    "R08"
+  ],
+  "seeds": [
+    42,
+    123,
+    314
+  ]
+}

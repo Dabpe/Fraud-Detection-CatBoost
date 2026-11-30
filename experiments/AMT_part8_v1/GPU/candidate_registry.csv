@@ -1,0 +1,15 @@
+candidate,description,n_features,part7_cache_name
+AMT-BASE,Original H01-minute,25,AMT-BASE
+AMT-REF24,Original V01-minute (E010-B),24,AMT-REF24
+REPLACE-5min,BASE25 with 15min replacing 5min,25,REPLACE-5min
+R00,ALL,63,AMT-ALL
+R01,ALL - G,59,DROP-G_dispersion
+R02,ALL - C,59,DROP-C_context
+R03,ALL - C - G,55,
+R04,R03 - E,49,
+R05,R03 - H,49,
+R06,R03 - E - H,43,
+R07,R03 - 5min count,54,
+R08,R06 - 5min count,42,
+R09,R03 - next gap,54,
+R10,R06 - next gap,42,
