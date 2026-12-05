@@ -1,0 +1,6 @@
+{
+  "cold_prior": 0.01,
+  "global_alpha": 100.0,
+  "category_alpha": 20.0,
+  "merchant_alpha": 20.0
+}

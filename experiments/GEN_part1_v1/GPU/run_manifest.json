@@ -1,0 +1,71 @@
+{
+  "purpose": "retrospective generalization diagnostic, not final selection",
+  "task_type": "GPU",
+  "catboost_version": "1.2.10",
+  "data_hash": {
+    "train.csv": "3b3bec8b14947fa29de93ec597cd5775fe1923b92afaf92925a5ce7b8072c718",
+    "test.csv": "7aee6a44aefdd2a2428c13b927f2d041b44ad60ed24f5bd8984ca45567d3c9a6"
+  },
+  "pipeline_hash": "978dc4601525d945e5bd547a3254584bb1327e46cd25ad0e21946cc737b80847",
+  "source_notebook": "23_E013_final_training_submission(2).ipynb",
+  "protocols": [
+    "FULL",
+    "BOUNDED",
+    "INDEPENDENT"
+  ],
+  "folds": [
+    [
+      1,
+      "2026-01-19",
+      "2026-01-25"
+    ],
+    [
+      2,
+      "2026-01-25",
+      "2026-01-31"
+    ],
+    [
+      3,
+      "2026-01-31",
+      "2026-02-06"
+    ]
+  ],
+  "seeds": [
+    42,
+    123,
+    314
+  ],
+  "final_seeds": [
+    42,
+    123,
+    314,
+    7,
+    21,
+    67,
+    101,
+    202,
+    404,
+    512,
+    777,
+    1024,
+    2026,
+    3407,
+    9999
+  ],
+  "iterations": {
+    "E012-A": {
+      "42": 331,
+      "123": 193,
+      "314": 252
+    },
+    "E013-A": {
+      "42": 264,
+      "123": 382,
+      "314": 600
+    }
+  },
+  "expected_fits": 54,
+  "new_fits": 54,
+  "cache_hits": 0,
+  "decision": "REVIEW_CONTEXT_SENSITIVITY_BEFORE_PHASE_G3"
+}

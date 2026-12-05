@@ -1,0 +1,82 @@
+{
+  "data_hash": {
+    "train.csv": "3b3bec8b14947fa29de93ec597cd5775fe1923b92afaf92925a5ce7b8072c718",
+    "test.csv": "7aee6a44aefdd2a2428c13b927f2d041b44ad60ed24f5bd8984ca45567d3c9a6"
+  },
+  "params": {
+    "iterations": 600,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 3.0,
+    "loss_function": "Logloss",
+    "eval_metric": "AUC",
+    "task_type": "GPU",
+    "random_seed": 42,
+    "verbose": false,
+    "allow_writing_files": false,
+    "devices": "0"
+  },
+  "catboost_version": "1.2.10",
+  "seeds": [
+    42,
+    123,
+    314
+  ],
+  "folds": [
+    [
+      "2026-01-19",
+      "2026-01-25"
+    ],
+    [
+      "2026-01-25",
+      "2026-01-31"
+    ],
+    [
+      "2026-01-31",
+      "2026-02-06"
+    ]
+  ],
+  "groups": {
+    "A_familiarity": [
+      "card_device_count_outside_1h",
+      "card_online_count_outside_1h",
+      "card_device_preference_outside_1h"
+    ],
+    "B_sharing": [
+      "device_unique_other_cards",
+      "device_cross_card_share",
+      "device_card_diversity_loo",
+      "device_singleton_txn_share_loo"
+    ],
+    "C_velocity": [
+      "card_online_surrounding_15min",
+      "card_device_surrounding_15min",
+      "card_device_nearest_gap"
+    ],
+    "D_ip_velocity": [
+      "ip_country_relative_velocity_1h",
+      "ip_country_foreign_relative_velocity_1h"
+    ],
+    "E_ip_familiarity": [
+      "foreign_ip_excess",
+      "ip_country_excess_surprisal_outside_1h",
+      "ip_channel_preference_outside_1h"
+    ],
+    "F_ip_sequence": [
+      "card_different_ip_count_15min",
+      "card_different_ip_ratio_15min"
+    ],
+    "G_ip_neighbor": [
+      "neighbor_foreign_ip_excess_max_15min",
+      "neighbor_ip_country_surprisal_max_15min",
+      "neighbor_foreign_ip_max_15min"
+    ],
+    "H_joint": [
+      "card_device_merchant_preference_outside_1h",
+      "neighbor_device_preference_min_15min"
+    ]
+  },
+  "source21": "c:\\Users\\acer\\Desktop\\Dabpe\\DADS\\Fraud-Detection-CatBoost\\experiments\\DEV_part7_v1\\GPU",
+  "source19": "c:\\Users\\acer\\Desktop\\Dabpe\\DADS\\Fraud-Detection-CatBoost\\experiments\\MER_part8_seed_v1\\GPU",
+  "source17": "c:\\Users\\acer\\Desktop\\Dabpe\\DADS\\Fraud-Detection-CatBoost\\experiments\\MER_part7_v1\\GPU"
+}

@@ -1,0 +1,55 @@
+{
+  "A_popularity": [
+    "merchant_txn_count_loo",
+    "merchant_unique_other_cards"
+  ],
+  "B_diversity": [
+    "merchant_card_diversity_loo",
+    "merchant_hhi_loo",
+    "merchant_entropy_loo",
+    "merchant_collision_loo",
+    "merchant_singleton_txn_share_loo"
+  ],
+  "C_context": [
+    "merchant_foreign_ratio_loo",
+    "merchant_online_ratio_loo",
+    "merchant_foreign_ip_ratio_loo"
+  ],
+  "D_familiarity": [
+    "card_reference_count",
+    "card_merchant_preference",
+    "merchant_card_share",
+    "card_merchant_count_outside_1h",
+    "card_merchant_count_surrounding_1h",
+    "card_merchant_preference_outside_1h"
+  ],
+  "E_velocity": [
+    "merchant_txn_surrounding_24h",
+    "merchant_cross_card_count_24h",
+    "merchant_foreign_cross_card_count_24h",
+    "merchant_nearest_cross_card_gap"
+  ],
+  "F_spending": [
+    "merchant_amount_mean_loo",
+    "merchant_amount_median_loo",
+    "merchant_amount_mad_loo",
+    "amount_to_merchant_median_loo",
+    "customer_merchant_spending_mismatch"
+  ],
+  "G_graph": [
+    "merchant_temporal_pair_support_max_15min",
+    "merchant_temporal_pair_support_mean_15min",
+    "merchant_neighbor_shared_cards_mean_15min",
+    "category_incoming_transition_surprisal"
+  ],
+  "H_neighbor": [
+    "neighbor_merchant_unique_other_cards_max_15min",
+    "neighbor_merchant_unique_other_cards_mean_15min",
+    "neighbor_merchant_txn_count_max_15min"
+  ],
+  "I_target": [
+    "merchant_fraud_rate_te_global",
+    "merchant_fraud_rate_te_category",
+    "merchant_historical_labeled_count"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "E012-A": [
+    {
+      "candidate": "ADD-H",
+      "seed": 42,
+      "weight": 0.3333333333333333
+    },
+    {
+      "candidate": "ADD-H",
+      "seed": 123,
+      "weight": 0.3333333333333333
+    },
+    {
+      "candidate": "ADD-H",
+      "seed": 314,
+      "weight": 0.3333333333333333
+    }
+  ],
+  "E012-B": [
+    {
+      "candidate": "R01",
+      "seed": 42,
+      "weight": 0.26666666666666666
+    },
+    {
+      "candidate": "R01",
+      "seed": 123,
+      "weight": 0.26666666666666666
+    },
+    {
+      "candidate": "R01",
+      "seed": 314,
+      "weight": 0.26666666666666666
+    },
+    {
+      "candidate": "ADD-H",
+      "seed": 42,
+      "weight": 0.06666666666666667
+    },
+    {
+      "candidate": "ADD-H",
+      "seed": 123,
+      "weight": 0.06666666666666667
+    },
+    {
+      "candidate": "ADD-H",
+      "seed": 314,
+      "weight": 0.06666666666666667
+    }
+  ],
+  "E012-C": [
+    {
+      "candidate": "R01",
+      "seed": 42,
+      "weight": 0.13333333333333333
+    },
+    {
+      "candidate": "R01",
+      "seed": 123,
+      "weight": 0.13333333333333333
+    },
+    {
+      "candidate": "R01",
+      "seed": 314,
+      "weight": 0.13333333333333333
+    },
+    {
+      "candidate": "R08",
+      "seed": 42,
+      "weight": 0.13333333333333333
+    },
+    {
+      "candidate": "R08",
+      "seed": 123,
+      "weight": 0.13333333333333333
+    },
+    {
+      "candidate": "R08",
+      "seed": 314,
+      "weight": 0.13333333333333333
+    },
+    {
+      "candidate": "ADD-H",
+      "seed": 42,
+      "weight": 0.06666666666666667
+    },
+    {
+      "candidate": "ADD-H",
+      "seed": 123,
+      "weight": 0.06666666666666667
+    },
+    {
+      "candidate": "ADD-H",
+      "seed": 314,
+      "weight": 0.06666666666666667
+    }
+  ]
+}

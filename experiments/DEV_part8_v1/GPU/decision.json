@@ -1,0 +1,31 @@
+{
+  "recommendation": "REVIEW_FOR_E013_FINAL_TRAINING",
+  "eligible": [
+    "ENS-DROP-H",
+    "ENS-DEV-ALL",
+    "ENS-DROP-C",
+    "ENS-DEV-GEO",
+    "ENS-DROP-A"
+  ],
+  "shortlist": [
+    "DEV-ALL",
+    "DROP-C",
+    "DROP-A",
+    "DEV-GEO",
+    "DROP-H"
+  ],
+  "best_candidate": "ENS-DROP-H",
+  "reference_auc": 0.9675074755077544,
+  "historical_champion_reproduced": true,
+  "all_seed42_historical_scores_reproduced": true,
+  "min_gain": 0.0005,
+  "max_fold_loss": 0.001,
+  "min_fold_wins": 2,
+  "fit_sources": {
+    "new_fit": 42,
+    "notebook21": 18,
+    "notebook19": 6,
+    "notebook17": 3
+  },
+  "note": "Repeated-fold exploratory comparisons; no independent holdout and no Kaggle result. Blends also must beat their strongest component. Review before final training."
+}

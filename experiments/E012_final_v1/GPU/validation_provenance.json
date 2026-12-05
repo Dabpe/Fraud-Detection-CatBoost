@@ -1,0 +1,19 @@
+{
+  "source19": "c:\\Users\\acer\\Desktop\\Dabpe\\DADS\\Fraud-Detection-CatBoost\\experiments\\MER_part8_seed_v1\\GPU",
+  "source_files_sha256": {
+    "run_manifest.json": "652d73d7428a15d2081023db5fcae05bcb3684abc4ba6200536ea4d767647f18",
+    "candidate_features.json": "84dd41a24da20106e55a3498bd41bb569611e6fdbf267b2a7d772328b2335f8b",
+    "iteration_plan.csv": "c2bb5e58091c1b38b6e4cba59611e584a7fd75aad9293752022a24a82f882afa",
+    "member_fold_results.csv": "0a094d160f949eafdbc12aac877e1b2002067d629957f50f17ab95885b91bb9d",
+    "aligned_oof_predictions.csv": "f4cd54457b3b81e300ff4248ca2cc2c80e0901cebfe28733f89a35f6cf2b97c0",
+    "decision.json": "c7847372261c409036011984bb765b2455b8b816c0c8bf500e450ace31e306a3",
+    "ensemble_weights.json": "08f1bc74678c8f658e12c09a80f20eb27db7381a7cda0cbf41918c0f7fd8a2b3"
+  },
+  "gate": {
+    "E012-A": true,
+    "E012-B": true,
+    "E012-C": true
+  },
+  "validation_catboost_version": "1.2.10",
+  "final_catboost_version": "1.2.10"
+}

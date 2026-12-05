@@ -1,0 +1,3 @@
+model,mean_auc,mean_ap,extra_seed_mean_gain,extra_seed_wins,passes_seed_check,advance
+MER-ENS02,0.9673534701791994,0.7155238731116058,0.0009886840846787446,2,True,True
+MER-ENS03,0.9673441233821708,0.7158460820886813,0.000732546983700307,2,True,True

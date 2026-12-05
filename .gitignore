@@ -19,3 +19,13 @@ wandb/
 
 # Temporary outputs
 outputs/
+
+# Generated experiment prediction files
+experiments/**/aligned_oof_predictions.csv
+
+# Prediction caches
+experiments/**/*.npz
+experiments/**/cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

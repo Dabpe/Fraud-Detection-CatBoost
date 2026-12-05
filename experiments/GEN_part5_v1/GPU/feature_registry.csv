@@ -1,0 +1,17 @@
+group,feature,action
+A_mean,shr_log_amount_mean,add
+A_mean,shr_log_amount_residual,add
+B_variance,shr_log_amount_sd,add
+B_variance,shr_log_amount_zscore,add
+C_device,shr_device_preference,add
+D_geography,shr_ip_preference,add
+D_geography,shr_foreign_ip_excess,add
+D_geography,shr_ip_channel_preference,add
+E_rate,shr_merchant_cross_card_rate,add
+E_rate,shr_neighbor_merchant_cross_card_rate_max,add
+F_support,shr_card_reference_count_loo,add
+F_support,shr_card_reference_count_outside_1h,add
+F_support,shr_card_channel_reference_count_outside_1h,add
+G_neighbor,exp_neighbor_merchant_other_cards_max_per_day,replace original count
+G_neighbor,exp_neighbor_merchant_other_cards_mean_per_day,replace original count
+G_neighbor,exp_neighbor_merchant_txn_max_per_day,replace original count

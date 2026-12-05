@@ -1,0 +1,23 @@
+{
+  "data_hash": {
+    "train.csv": "3b3bec8b14947fa29de93ec597cd5775fe1923b92afaf92925a5ce7b8072c718",
+    "test.csv": "7aee6a44aefdd2a2428c13b927f2d041b44ad60ed24f5bd8984ca45567d3c9a6"
+  },
+  "source_cache": "c:\\Users\\acer\\Desktop\\Dabpe\\DADS\\Fraud-Detection-CatBoost\\experiments\\MER_part7_v1\\GPU",
+  "source_backend": "GPU",
+  "seed": 42,
+  "budgets": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "source_names": {
+    "R08": "MER-BASE",
+    "R01": "MER-REF59",
+    "ADD-H": "ADD-H_neighbor",
+    "MER-COMPACT": "MER-COMPACT",
+    "DROP-F": "DROP-F_spending",
+    "MER-ALL": "MER-ALL"
+  }
+}

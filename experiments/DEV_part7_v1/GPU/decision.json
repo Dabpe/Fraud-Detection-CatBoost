@@ -1,0 +1,28 @@
+{
+  "recommendation": "REVIEW_PART8",
+  "eligible": [
+    "DEV-ALL",
+    "DROP-C",
+    "DROP-A",
+    "DROP-B",
+    "DROP-G",
+    "DROP-E",
+    "DROP-H",
+    "DROP-F",
+    "ADD-F",
+    "DEV-GEO",
+    "DROP-D",
+    "DEV-CORE",
+    "ADD-D"
+  ],
+  "baseline_auc": 0.9670157886095266,
+  "historical_baseline_matches": true,
+  "min_gain": 0.0005,
+  "max_fold_loss": 0.001,
+  "seed": 42,
+  "fit_sources": {
+    "new_fit": 57,
+    "notebook17": 3
+  },
+  "note": "Repeated-fold exploratory results, not independent validation. No automatic final training/submission."
+}

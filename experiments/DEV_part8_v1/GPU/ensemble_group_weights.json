@@ -1,0 +1,56 @@
+{
+  "REF-E012-A": {
+    "DEV-BASE": 1.0
+  },
+  "ENS-DEV-ALL": {
+    "DEV-ALL": 1.0
+  },
+  "BLEND-DEV-ALL": {
+    "DEV-ALL": 0.8,
+    "DEV-BASE": 0.2
+  },
+  "ENS-DROP-C": {
+    "DROP-C": 1.0
+  },
+  "BLEND-DROP-C": {
+    "DROP-C": 0.8,
+    "DEV-BASE": 0.2
+  },
+  "ENS-DROP-A": {
+    "DROP-A": 1.0
+  },
+  "BLEND-DROP-A": {
+    "DROP-A": 0.8,
+    "DEV-BASE": 0.2
+  },
+  "ENS-DEV-GEO": {
+    "DEV-GEO": 1.0
+  },
+  "BLEND-DEV-GEO": {
+    "DEV-GEO": 0.8,
+    "DEV-BASE": 0.2
+  },
+  "ENS-DROP-H": {
+    "DROP-H": 1.0
+  },
+  "BLEND-DROP-H": {
+    "DROP-H": 0.8,
+    "DEV-BASE": 0.2
+  },
+  "ENS-TOP2": {
+    "DEV-ALL": 0.5,
+    "DROP-C": 0.5
+  },
+  "ENS-TOP3": {
+    "DEV-ALL": 0.3333333333333333,
+    "DROP-C": 0.3333333333333333,
+    "DROP-A": 0.3333333333333333
+  },
+  "ENS-TOP5": {
+    "DEV-ALL": 0.2,
+    "DROP-C": 0.2,
+    "DROP-A": 0.2,
+    "DROP-H": 0.2,
+    "DEV-GEO": 0.2
+  }
+}

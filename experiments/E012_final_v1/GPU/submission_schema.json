@@ -1,0 +1,11 @@
+{
+  "columns": [
+    "transaction_id",
+    "fraud_probability"
+  ],
+  "id_column": "transaction_id",
+  "prediction_column": "fraud_probability",
+  "template_path": "c:\\Users\\acer\\Desktop\\Dabpe\\DADS\\Fraud-Detection-CatBoost\\data\\sample_submission.csv",
+  "template_sha256": "8509f08ca83cc167af8f1ecb667400f817ef447b1778096b906abec35ddb8623",
+  "n_rows": 39803
+}

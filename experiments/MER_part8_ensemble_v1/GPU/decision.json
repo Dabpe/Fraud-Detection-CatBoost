@@ -1,0 +1,13 @@
+{
+  "recommendation": "TEST_SEED_ROBUSTNESS",
+  "eligible": [
+    "ENS-M02"
+  ],
+  "best_merchant_blend": "ENS-M02",
+  "strongest_single": "R01",
+  "ens_base_mean_auc": 0.9679577950468422,
+  "min_gain": 0.0005,
+  "max_fold_loss": 0.001,
+  "min_fold_wins": 2,
+  "notes": "Exploratory seed-42 OOF comparisons; not E011-E and not a fresh holdout. No submission or true hidden-fraud labels."
+}

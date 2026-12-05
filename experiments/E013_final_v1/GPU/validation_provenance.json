@@ -1,0 +1,22 @@
+{
+  "source22": "c:\\Users\\acer\\Desktop\\Dabpe\\DADS\\Fraud-Detection-CatBoost\\experiments\\DEV_part8_v1\\GPU",
+  "source_files_sha256": {
+    "run_manifest.json": "a13c8a529438e10d075be243c3cd268e54941d342e8093d39959f6d777074f31",
+    "candidate_features.json": "eeba2c590fee114d5fffbf170ccc835827543574a8ffa66703a992a81d849f44",
+    "iteration_plan.csv": "76bd7ca2880d9f992f1205ad17896306faf088889b93af10911ccc151e135ea5",
+    "member_fold_results.csv": "304093a22ce1dbe051b258c93b798f3a394bedc6f7457f621c29705be4ec414c",
+    "aligned_oof_predictions.csv": "8c330486b8ca0cf9bade7dfb9f5af1a8096faf857002c941a3e9eb4a69d0b559",
+    "aligned_member_oof_predictions.csv": "95dad9dd12dd8b6e0b0c1453da006a93784437c316186371e3964b03df2c4991",
+    "decision.json": "61e08e131f313bbd81b45c83f7dab7aaa7a855258b5088efca14b9e3c098b589",
+    "decision_gate.csv": "b7aff5735c2fc073f774eff9f703baa0ab39edb9346a40086ed6b2b122faa43b",
+    "ensemble_weights.json": "337c6cbd45e43119eae9143c8526ebe3c8afdac93c385c62b8dae550a167419b",
+    "ensemble_summary.csv": "3ff08023113e75b132e5993e2ac4d7baf9ccdb7b57f5728fb9244169bac68198"
+  },
+  "gate": {
+    "E013-A": true,
+    "E013-B": true,
+    "E013-C": true
+  },
+  "validation_catboost_version": "1.2.10",
+  "final_catboost_version": "1.2.10"
+}

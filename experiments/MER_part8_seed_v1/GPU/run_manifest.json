@@ -1,0 +1,28 @@
+{
+  "data_hash": {
+    "train.csv": "3b3bec8b14947fa29de93ec597cd5775fe1923b92afaf92925a5ce7b8072c718",
+    "test.csv": "7aee6a44aefdd2a2428c13b927f2d041b44ad60ed24f5bd8984ca45567d3c9a6"
+  },
+  "task_type": "GPU",
+  "params": {
+    "iterations": 600,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 3.0,
+    "loss_function": "Logloss",
+    "eval_metric": "AUC",
+    "task_type": "GPU",
+    "random_seed": 42,
+    "verbose": false,
+    "allow_writing_files": false,
+    "devices": "0"
+  },
+  "seeds": [
+    42,
+    123,
+    314
+  ],
+  "catboost_version": "1.2.10",
+  "source15": "c:\\Users\\acer\\Desktop\\Dabpe\\DADS\\Fraud-Detection-CatBoost\\experiments\\AMT_part8_v1\\GPU",
+  "source17": "c:\\Users\\acer\\Desktop\\Dabpe\\DADS\\Fraud-Detection-CatBoost\\experiments\\MER_part7_v1\\GPU"
+}

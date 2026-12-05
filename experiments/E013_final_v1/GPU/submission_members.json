@@ -1,0 +1,53 @@
+{
+  "E013-A": [
+    {
+      "candidate": "DROP-H",
+      "seed": 42,
+      "weight": 0.3333333333333333
+    },
+    {
+      "candidate": "DROP-H",
+      "seed": 123,
+      "weight": 0.3333333333333333
+    },
+    {
+      "candidate": "DROP-H",
+      "seed": 314,
+      "weight": 0.3333333333333333
+    }
+  ],
+  "E013-B": [
+    {
+      "candidate": "DEV-ALL",
+      "seed": 42,
+      "weight": 0.3333333333333333
+    },
+    {
+      "candidate": "DEV-ALL",
+      "seed": 123,
+      "weight": 0.3333333333333333
+    },
+    {
+      "candidate": "DEV-ALL",
+      "seed": 314,
+      "weight": 0.3333333333333333
+    }
+  ],
+  "E013-C": [
+    {
+      "candidate": "DROP-C",
+      "seed": 42,
+      "weight": 0.3333333333333333
+    },
+    {
+      "candidate": "DROP-C",
+      "seed": 123,
+      "weight": 0.3333333333333333
+    },
+    {
+      "candidate": "DROP-C",
+      "seed": 314,
+      "weight": 0.3333333333333333
+    }
+  ]
+}

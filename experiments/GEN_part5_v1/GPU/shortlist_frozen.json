@@ -1,0 +1,15 @@
+{
+  "selected_group": "SHR-D",
+  "models": [
+    "DROP-CARD",
+    "EXP-REPLACE",
+    "SHR-ALL",
+    "SHR-D"
+  ],
+  "rule": "best single group by equal-weight mean paired primary AUC gain; alphabetical tie-break",
+  "seeds": [
+    42,
+    123,
+    314
+  ]
+}

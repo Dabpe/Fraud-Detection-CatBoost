@@ -1,0 +1,19 @@
+{
+  "recommendation": "REVIEW_FOR_E012_FINAL_TRAINING",
+  "eligible": [
+    "MER-ENS02",
+    "MER-ENS03"
+  ],
+  "best_merchant_blend": "MER-ENS02",
+  "strongest_seed_ensemble": "REF-R01",
+  "min_gain": 0.0005,
+  "max_fold_loss": 0.001,
+  "min_fold_wins": 2,
+  "all_historical_scores_reproduced": true,
+  "fit_sources": {
+    "notebook15": 18,
+    "new_fit": 6,
+    "notebook17": 3
+  },
+  "note": "Exploratory matched validation, not independent holdout or public leaderboard evidence. Review cache discrepancies and repeated-fold selection bias before final training."
+}

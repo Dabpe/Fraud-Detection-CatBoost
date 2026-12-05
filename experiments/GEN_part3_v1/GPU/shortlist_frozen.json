@@ -1,0 +1,36 @@
+{
+  "models": [
+    "GEN-BASE13",
+    "GEN-NOID13",
+    "DROP-MERCHANT",
+    "DROP-CARD"
+  ],
+  "rule": "three fixed anchors + best equal-weight primary mean gain",
+  "seeds": [
+    42,
+    123,
+    314
+  ],
+  "folds": [
+    [
+      1,
+      "2026-01-19",
+      "2026-01-25"
+    ],
+    [
+      2,
+      "2026-01-25",
+      "2026-01-31"
+    ],
+    [
+      3,
+      "2026-01-31",
+      "2026-02-06"
+    ]
+  ],
+  "pipeline_hash": "978dc4601525d945e5bd547a3254584bb1327e46cd25ad0e21946cc737b80847",
+  "data_hash": {
+    "train.csv": "3b3bec8b14947fa29de93ec597cd5775fe1923b92afaf92925a5ce7b8072c718",
+    "test.csv": "7aee6a44aefdd2a2428c13b927f2d041b44ad60ed24f5bd8984ca45567d3c9a6"
+  }
+}

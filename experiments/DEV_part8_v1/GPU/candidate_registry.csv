@@ -1,0 +1,12 @@
+candidate,n_features,removed_groups,historical
+DEV-BASE,45,ABCDEFGH,True
+DEV-ALL,67,,True
+DROP-C,64,C,True
+DROP-A,64,A,True
+DROP-B,63,B,True
+R04,60,AB,False
+R05,61,AC,False
+R06,60,BC,False
+R07,57,ABC,False
+DEV-GEO,55,ABCH,True
+DROP-H,65,H,True
